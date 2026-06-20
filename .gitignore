@@ -1,0 +1,8 @@
+video/
+unused/
+
+venv/
+.venv/
+__pycache__/
+.env
+.vscode/
