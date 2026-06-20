@@ -1,0 +1,9 @@
+I can help you with that.
+
+You're trying to style HTML elements with CSS, right? Unfortunately, I don't see any video chunk that directly answers this question.
+
+However, in Video 13, at timestamp 482.0-484.08 seconds, it's mentioned that "And you can style it with CSS etc." This is the closest relevant content I could find.
+
+If you watch this part of the video, you'll learn more about how to apply CSS styles to your HTML elements. It might not be exactly what you're looking for, but it should give you a good starting point.
+
+Would you like me to guide you on how to apply CSS styles in the next few minutes?

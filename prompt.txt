@@ -1,0 +1,9 @@
+ I am teaching web development in Sigma web development course. Here are video subtitle chunks containing video title. video number, start time in seconds,
+end time in seconds, the text at that time:
+[{"title":"Entities, Code tag and more on HTML ","number":"13","start":482.0,"end":484.08,"text":" And you can style it with CSS etc."},{"title":"Entities, Code tag and more on HTML ","number":"13","start":281.12,"end":284.16,"text":" And you can also style it with CSS."},{"title":"Entities, Code tag and more on HTML ","number":"13","start":300.4,"end":303.2,"text":" And you can style it obviously with the help of CSS."},{"title":"Entities, Code tag and more on HTML ","number":"13","start":330.48,"end":331.6,"text":" we will center with CSS."},{"title":"Entities, Code tag and more on HTML ","number":"13","start":518.48,"end":520.32,"text":" we will do CSS."}]
+---------------------------
+"how to style with css"
+User asked this question realted to the video chunks, you have to answer in a human way, where and how much
+content is taught where (in which video and at what timestamp) and guide the user to go to that 
+particular video. If user asks unrelated question, tell him that you can only answer
+questions related to the course.
